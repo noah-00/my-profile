@@ -30,6 +30,17 @@ export const FixedSidebar = () => {
             <div className="h-6 w-6 hover:bg-primary i-ion-logo-github" />
           </a>
         </div>
+        <div className="grid rounded place-content-center my-3">
+          <a
+            className="link"
+            href="https://dev.to/noah-00"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="DEV Community"
+          >
+            <div className="h-6 w-6 hover:bg-primary i-fa6-brands-dev" />
+          </a>
+        </div>
       </MotionFadeInFromTop>
       <MotionFadeInFromTop delay={1.5}>
         <div className="flex justify-center" rel="noopener noreferrer">
