@@ -78,7 +78,7 @@
         "year": "2025/07 ~",
         "location": "Vancouver, Canada",
         "title": "my.music Ltd.",
-        "description": "Frontend Web Developer working on the .MUSIC domain platform.",
+        "description": "Product Engineer working on the .MUSIC domain platform.",
         "projectsCount": "2",
         "projects": [
           {
@@ -95,11 +95,26 @@
           }
         ]
       },
+      "FINDMYADU": {
+        "year": "2025/03 ~ 2025/07",
+        "location": "Remote, USA (Contract)",
+        "title": "Find My ADU",
+        "description": "Product Engineer building a new travel service from scratch.",
+        "projectsCount": "1",
+        "projects": [
+          {
+            "title": "Travel Service MVP Development",
+            "year": "2025/03 ~ 2025/07",
+            "description": "Built and launched a travel MVP from scratch for a US startup, handling everything from Next.js architecture and Supabase auth to Google Places API integration and deployment. Managed the project end-to-end across multiple sprints, including technical documentation for handoff.",
+            "techStackKeys": "TS,REACT,NEXT,TAIL"
+          }
+        ]
+      },
       "STUDYPOCKET": {
         "year": "2024/12 ~ 2026/05",
-        "location": "Tokyo, Japan",
+        "location": "Tokyo, Japan (Contract)",
         "title": "StudyPocket Inc.",
-        "description": "Working as a full-stack engineer, responsible for the development of in-house products.",
+        "description": "Product Engineer working on in-house AI products.",
         "projectsCount": "2",
         "projects": [
           {
@@ -113,6 +128,27 @@
             "year": "2025/01 ~",
             "description": "Mainly responsible for front-end development of a generative AI service for educational institutions. Worked on rebuilding the application, implementing a new admin dashboard, and optimizing API integration.",
             "techStackKeys": "TS,REACT,NEXT,TAIL,JOTAI,NODE"
+          }
+        ]
+      },
+      "SIGNITE": {
+        "year": "2024/02 ~ 2024/12",
+        "location": "Tokyo, Japan (Contract)",
+        "title": "Signite Inc.",
+        "description": "As a Frontend Engineer, I worked on the website of a travel media brand.",
+        "projectsCount": "2",
+        "projects": [
+          {
+            "title": "Mobile-First Redesign of a Travel Media Site",
+            "year": "2024/02 ~ 2024/12",
+            "description": "Rebuilt the website of a travel guide brand from jQuery to Next.js and Tailwind CSS. Since most users visit on mobile, I worked with designers to create a mobile-first design system and replaced the existing pages.",
+            "techStackKeys": "TS,REACT,NEXT,TAIL"
+          },
+          {
+            "title": "Performance and SEO Improvements for a Travel Media Site",
+            "year": "2024/02 ~ 2024/12",
+            "description": "Moved the site from client-side rendering (CSR) to server-side rendering (SSR) with the Next.js App Router, and redesigned data fetching in Server Components to make pages load faster. I also built a system for A/B testing the search UI and added social login with AWS Cognito.",
+            "techStackKeys": "TS,REACT,NEXT,TAIL,AWS"
           }
         ]
       },

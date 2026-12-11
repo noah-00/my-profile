@@ -78,7 +78,7 @@
         "year": "2025/07 ~",
         "location": "バンクーバー、カナダ",
         "title": "my.music Ltd.",
-        "description": "フロントエンド Web 開発者として、.MUSIC ドメインプラットフォームの開発に従事。",
+        "description": "プロダクトエンジニアとして、.MUSIC ドメインプラットフォームの開発を担当",
         "projectsCount": "2",
         "projects": [
           {
@@ -95,11 +95,26 @@
           }
         ]
       },
+      "FINDMYADU": {
+        "year": "2025/03 ~ 2025/07",
+        "location": "リモート、アメリカ（業務委託）",
+        "title": "Find My ADU",
+        "description": "プロダクトエンジニアとして、新規事業の旅行サービスを0から開発",
+        "projectsCount": "1",
+        "projects": [
+          {
+            "title": "旅行サービス MVP 新規開発",
+            "year": "2025/03 ~ 2025/07",
+            "description": "アメリカのスタートアップから依頼を受け、旅行サービスの MVP を0から作って公開しました。Next.js の設計、Supabase での認証、Google Places API との連携、デプロイまでを担当し、複数のスプリントにわたって一人で進めました。引き継ぎ用の技術ドキュメントも作りました。",
+            "techStackKeys": "TS,REACT,NEXT,TAIL"
+          }
+        ]
+      },
       "STUDYPOCKET": {
         "year": "2024/12 ~ 2026/05",
-        "location": "東京、日本",
+        "location": "東京、日本（業務委託）",
         "title": "スタディポケット株式会社",
-        "description": "フルスタックエンジニアとして、自社プロダクトの開発を担当",
+        "description": "プロダクトエンジニアとして、自社AIプロダクトの開発を担当",
         "projectsCount": "2",
         "projects": [
           {
@@ -113,6 +128,27 @@
             "year": "2025/01 ~",
             "description": "教育機関向け生成AIサービスの、主にフロントエンド開発を担当。アプリの再構築・管理画面の新規実装・API連携の最適化などに取り組みました。",
             "techStackKeys": "TS,REACT,NEXT,TAIL,JOTAI,NODE"
+          }
+        ]
+      },
+      "SIGNITE": {
+        "year": "2024/02 ~ 2024/12",
+        "location": "東京、日本（業務委託）",
+        "title": "株式会社Signite",
+        "description": "フロントエンドエンジニアとして、旅行メディアの Web 開発を担当",
+        "projectsCount": "2",
+        "projects": [
+          {
+            "title": "旅行メディア スマホ向けリニューアル",
+            "year": "2024/02 ~ 2024/12",
+            "description": "旅行ガイドブランドの Web サイトを、jQuery から Next.js・Tailwind CSS へ作り直しました。ユーザーの大半がスマホで見ているため、デザイナーと一緒にスマホを優先したデザインシステムを作り、画面を置き換えました。",
+            "techStackKeys": "TS,REACT,NEXT,TAIL"
+          },
+          {
+            "title": "旅行メディア 表示速度・SEO 改善",
+            "year": "2024/02 ~ 2024/12",
+            "description": "Next.js（App Router）でクライアント側の描画（CSR）からサーバー側の描画（SSR）へ移し、Server Components でデータの取り方を作り直して、表示を速くしました。あわせて、検索画面の A/B テストの仕組みと、AWS Cognito を使った SNS ログインも作りました。",
+            "techStackKeys": "TS,REACT,NEXT,TAIL,AWS"
           }
         ]
       },
