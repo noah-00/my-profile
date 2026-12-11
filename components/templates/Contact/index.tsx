@@ -20,7 +20,7 @@ export const Contact = async (props: Props) => {
   return (
     <section id="Contact">
       <MotionFadeInFromBottomWithScroll>
-        <SectionTitle title="Contact" index="04" />
+        <SectionTitle title="Contact" index="05" />
       </MotionFadeInFromBottomWithScroll>
       <MotionFadeInFromBottomWithScroll>
         <div className="hero">
@@ -35,7 +35,7 @@ export const Contact = async (props: Props) => {
               </p>
               <a
                 href={`mailto:${MAIL_ADDRESS}`}
-                className="btn btn-primary btn-outline shadow-[inset_0px_0px_8px_1px] shadow-primary"
+                className="btn btn-primary"
               >
                 <span className="h-4 w-4 i-ion-paper-airplane"></span>
                 {t('contact.button')}

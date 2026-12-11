@@ -17,11 +17,11 @@ export const PortfolioItem = (props: Props) => {
   return (
     <>
       <div className={`px-8 py-16 lg:flex hidden ${isOdd ? 'flex-row-reverse' : 'flex-row'}`}>
-        <Image alt="AnkiQuikcer" src={props.image} className="w-2/4" />
+        <Image alt={props.title} src={props.image} className="w-2/4" />
         <div className="w-2/4 relative">
           <div
-            className={`w-full p-1 absolute -left-10 -top-4 space-y-5 ${
-              isOdd ? 'text-left' : 'text-right'
+            className={`w-full p-1 absolute left-0 -top-4 space-y-5 text-left ${
+              isOdd ? 'pr-10' : 'pl-10'
             }`}
           >
             <p className="text-primary text-sm">{props.subTitle}</p>
@@ -40,6 +40,7 @@ export const PortfolioItem = (props: Props) => {
               })}
             </div>
             <div className="space-x-4 pl-2">
+              {props.github && (
               <a
                 className="link"
                 href={props.github}
@@ -49,6 +50,8 @@ export const PortfolioItem = (props: Props) => {
               >
                 <div className="h-7 w-7 hover:bg-primary i-ion-logo-github" />
               </a>
+              )}
+              {props.demo && (
               <a
                 className="link"
                 href={props.demo}
@@ -58,12 +61,13 @@ export const PortfolioItem = (props: Props) => {
               >
                 <div className="h-7 w-7 hover:bg-primary i-clarity-pop-out-line" />
               </a>
+              )}
             </div>
           </div>
         </div>
       </div>
       <div className="lg:hidden py-4">
-        <Image alt="AnkiQuikcer" src={props.image} className="w-full" />
+        <Image alt={props.title} src={props.image} className="w-full" />
         <div className="mt-4 mx-4">
           <div className="p-1 space-y-6">
             <p className="text-primary text-sm">{props.subTitle}</p>
@@ -82,6 +86,7 @@ export const PortfolioItem = (props: Props) => {
               })}
             </div>
             <div className="space-x-4">
+              {props.github && (
               <a
                 className="link"
                 href={props.github}
@@ -91,6 +96,8 @@ export const PortfolioItem = (props: Props) => {
               >
                 <div className="h-7 w-7 hover:bg-primary i-ion-logo-github" />
               </a>
+              )}
+              {props.demo && (
               <a
                 className="link"
                 href={props.demo}
@@ -100,6 +107,7 @@ export const PortfolioItem = (props: Props) => {
               >
                 <div className="h-7 w-7 hover:bg-primary i-clarity-pop-out-line" />
               </a>
+              )}
             </div>
           </div>
         </div>

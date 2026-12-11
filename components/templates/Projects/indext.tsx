@@ -10,7 +10,7 @@ import { MotionFadeInFromBottom } from '@/components/motion/MotionFadeInFromBott
 
 import { THEME_DARK } from '@/utils/Const'
 
-const TABS = ['Web Services', 'Web Sites']
+const TABS = ['Products', 'Sharing']
 
 type Props = {
   projects: {
@@ -76,12 +76,16 @@ export const Projects = (props: Props) => {
                         })}
                     </div>
                     <div className="space-x-4 mt-2">
-                      <a className="link" href={project.github} target="_blank">
-                        <div className="h-7 w-7 hover:bg-primary i-ion-logo-github"></div>
-                      </a>
-                      <a className="link" href={project.demo} target="_blank">
-                        <div className="h-7 w-7 hover:bg-primary i-clarity-pop-out-line"></div>
-                      </a>
+                      {project.github && (
+                        <a className="link" href={project.github} target="_blank">
+                          <div className="h-7 w-7 hover:bg-primary i-ion-logo-github"></div>
+                        </a>
+                      )}
+                      {project.demo && (
+                        <a className="link" href={project.demo} target="_blank">
+                          <div className="h-7 w-7 hover:bg-primary i-clarity-pop-out-line"></div>
+                        </a>
+                      )}
                     </div>
                   </div>
                 </div>

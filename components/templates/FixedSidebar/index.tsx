@@ -11,7 +11,7 @@ export const FixedSidebar = () => {
         <div className="grid rounded place-content-center my-3">
           <a
             className="link"
-            href="https://www.linkedin.com/in/naoya-ishizaka-a1898a292/"
+            href="https://www.linkedin.com/in/naoya-ishizaka/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
@@ -28,6 +28,17 @@ export const FixedSidebar = () => {
             aria-label="GitHub"
           >
             <div className="h-6 w-6 hover:bg-primary i-ion-logo-github" />
+          </a>
+        </div>
+        <div className="grid rounded place-content-center my-3">
+          <a
+            className="link"
+            href="https://dev.to/noah-00"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="DEV Community"
+          >
+            <div className="h-6 w-6 hover:bg-primary i-fa6-brands-dev" />
           </a>
         </div>
       </MotionFadeInFromTop>

@@ -11,7 +11,7 @@ export const Footer = () => {
           <div className="grid rounded place-content-center">
             <a
               className="link"
-              href="https://www.linkedin.com/in/naoya-ishizaka-a1898a292/"
+              href="https://www.linkedin.com/in/naoya-ishizaka/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Link to LinkedIn"
@@ -28,6 +28,17 @@ export const Footer = () => {
               aria-label="Link to GitHub"
             >
               <div className="h-6 w-6 bg-primary hover:bg-secondary i-ion-logo-github" />
+            </a>
+          </div>
+          <div className="grid rounded place-content-center">
+            <a
+              className="link"
+              href="https://dev.to/noah-00"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Link to DEV Community"
+            >
+              <div className="h-6 w-6 bg-primary hover:bg-secondary i-fa6-brands-dev" />
             </a>
           </div>
         </div>

@@ -9,25 +9,25 @@ type Props = {
   download?: string
 }
 
+const BUTTON_CLASS = 'btn btn-primary btn-outline'
+
 export const MoreLink = (props: Props) => {
   return (
-    <div className="lg:mt-16 mt-6 flex justify-end font-semibold text-primary">
+    <div className="lg:mt-16 mt-10 flex justify-center">
       {props.isATag ? (
         <a
           href={props.href}
-          className="flex items-center space-x-2 pr-2 hover:pr-0 hover:space-x-4 hover:underline decoration-primary underline-offset-4"
+          className={BUTTON_CLASS}
           download={props.download}
+          target="_blank"
+          rel="noopener noreferrer"
         >
-          <span>{props.children}</span>
-          <span className="i-ion-arrow-right-b"></span>
+          {props.children}
+          <span className="h-4 w-4 i-ion-open-outline"></span>
         </a>
       ) : (
-        <Link
-          href={props.href}
-          className="flex items-center space-x-2 pr-2 hover:pr-0 hover:space-x-4 hover:underline decoration-primary underline-offset-4"
-        >
-          <span>{props.children}</span>
-          <span className="i-ion-arrow-right-b"></span>
+        <Link href={props.href} className={BUTTON_CLASS}>
+          {props.children}
         </Link>
       )}
     </div>

@@ -1,13 +1,16 @@
 import AnkiQuikcer from '@/public/images/anki_quikcer.png'
+import HairCome from '@/public/images/haircome.jpg'
+import TalkFrogUpwork from '@/public/images/talk_frog_upwork.jpg'
 
 export const HEADER_MENU = [
   'header.nabs.about',
   'header.nabs.experience',
+  'header.nabs.recommendations',
   'header.nabs.portfolio',
   'header.nabs.contact'
 ]
 
-export const TIME_LINE_ITEM_KEYS = ['MYMUSIC', 'STUDYPOCKET', 'TDC', 'WINOO']
+export const TIME_LINE_ITEM_KEYS = ['MYMUSIC', 'FINDMYADU', 'STUDYPOCKET', 'SIGNITE', 'TDC', 'WINOO']
 
 export const TECH_STACKS: { [key: string]: { name: string } } = {
   VUE: { name: 'Vue.js' },
@@ -45,4 +48,7 @@ export const TECH_STACKS: { [key: string]: { name: string } } = {
 
 export const MAIL_ADDRESS = 'naoya.ishizaka.tech@gmail.com'
 
-export const PROJECTS = [AnkiQuikcer]
+export const PROJECTS = [HairCome, TalkFrogUpwork, AnkiQuikcer]
+
+export const LINKEDIN_RECOMMENDATIONS_URL = 'https://www.linkedin.com/in/naoya-ishizaka/details/recommendations/'
+export const RECOMMENDATION_COUNT = 2
