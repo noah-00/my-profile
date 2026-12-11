@@ -5,7 +5,6 @@ import { RenderText } from '@/components/parts/RenderText'
 
 import { getTranslationInSSR } from '@/app/i18n/index'
 import myPicture from '@/public/images/me_1.png'
-import { MAIL_ADDRESS } from '@/utils/MtData'
 import { getExperienceYears } from '@/utils/Utils'
 
 type TypeProps = {
@@ -44,18 +43,7 @@ export const Top = async (props: TypeProps) => {
           <h2 className="text-[30px] font-semibold">Product Engineer</h2>
         </RenderText>
         <RenderText delay={0.8}>
-          <p>
-            {t('top.introduction', { experienceYears })}
-          </p>
-        </RenderText>
-        <RenderText delay={0.9}>
-          <a
-            href={`mailto:${MAIL_ADDRESS}`}
-            className="btn btn-primary btn-outline shadow-[inset_0px_0px_8px_1px] shadow-primary mt-2"
-          >
-            <span className="h-4 w-4 i-ion-paper-airplane" aria-hidden />
-            {t('contact.button')}
-          </a>
+          <p>{t('top.introduction', { experienceYears })}</p>
         </RenderText>
       </div>
     </div>
