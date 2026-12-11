@@ -13,8 +13,7 @@
     }
   },
   "top": {
-    "introduction-1": "TypeScript・React・Solid・Node.js を中心に、{{experienceYears}}年以上 Web プロダクトの開発に携わっています。",
-    "introduction-2": "課題を見つけるところから、設計・実装・リリース後の改善まで一貫して担当し、事業の数字を動かすプロダクトづくりに取り組んでいます。"
+    "introduction": "TypeScript・React・Solid・Node.js を中心に、{{experienceYears}}年以上 Web プロダクトの開発に携わっています。"
   },
   "about": {
     "howIWork": {

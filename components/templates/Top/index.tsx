@@ -45,9 +45,7 @@ export const Top = async (props: TypeProps) => {
         </RenderText>
         <RenderText delay={0.8}>
           <p>
-            {t('top.introduction-1', { experienceYears })}
-            <br />
-            {t('top.introduction-2')}
+            {t('top.introduction', { experienceYears })}
           </p>
         </RenderText>
         <RenderText delay={0.9}>

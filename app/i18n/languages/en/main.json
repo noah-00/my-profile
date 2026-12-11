@@ -13,8 +13,7 @@
     }
   },
   "top": {
-    "introduction-1": "Product Engineer with {{experienceYears}}+ years of experience specializing in TypeScript, React, Solid, and Node.js.",
-    "introduction-2": "I own products end to end — from finding the problem to design, build, and post-launch improvement — and focus on moving business metrics."
+    "introduction": "{{experienceYears}}+ years of experience building web products with TypeScript, React, Solid, and Node.js."
   },
   "about": {
     "howIWork": {
