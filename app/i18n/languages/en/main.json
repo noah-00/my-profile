@@ -16,22 +16,6 @@
     "introduction": "{{experienceYears}}+ years of experience building web products with TypeScript, React, Solid, and Node.js."
   },
   "about": {
-    "howIWork": {
-      "label": "How I Work",
-      "intro": "I think of frontend as part of the product — not just tickets and components. I care whether flows make sense, whether the UI holds up under real use, and whether the next developer can make changes without fighting the codebase.",
-      "item1": {
-        "title": "Speak up when it matters",
-        "body": "If a tweak to copy, layout, or a step in the flow can reduce drop-off or cut support load, I'll say so. Done isn't enough — the best work leaves things a bit better for users and the business than they were yesterday."
-      },
-      "item2": {
-        "title": "Performance you can feel — not just promise",
-        "body": "I use DevTools, profiling, and lazy loading where it counts, so pages feel fast on real networks and real devices — not just in a design file."
-      },
-      "item3": {
-        "title": "No vibes-only design",
-        "body": "When UI choices stop at \"looks fine,\" spacing and color drift between screens and output slides into generic. I'd rather start from shared rules — tokens, components, a design system — so design and code stay aligned."
-      }
-    },
     "information": {
       "skillsLabel": "Skills",
       "languagesLabel": "Programming Language",
