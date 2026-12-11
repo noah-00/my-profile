@@ -11,7 +11,7 @@ export const FixedSidebar = () => {
         <div className="grid rounded place-content-center my-3">
           <a
             className="link"
-            href="https://www.linkedin.com/in/naoya-ishizaka-a1898a292/"
+            href="https://www.linkedin.com/in/naoya-ishizaka/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"

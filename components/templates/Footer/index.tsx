@@ -11,7 +11,7 @@ export const Footer = () => {
           <div className="grid rounded place-content-center">
             <a
               className="link"
-              href="https://www.linkedin.com/in/naoya-ishizaka-a1898a292/"
+              href="https://www.linkedin.com/in/naoya-ishizaka/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Link to LinkedIn"
