@@ -48,7 +48,7 @@
       {
         "subTitle": "個人開発",
         "title": "Anki Quicker",
-        "description": "Anki Quickerは、人気の学習アプリAnkiのGoogle拡張機能です。英単語のカードの追加をより効率的にしてくれます。",
+        "description": "Anki Quickerは、人気の学習アプリAnkiのChrome拡張機能です。英単語のカードの追加をより効率的にしてくれます。",
         "image": "AnkiQuikcer",
         "technologies": "TypeScript,React,Next.js,Tailwind,Anki-Connect-API",
         "github": "https://github.com/noah-00/anki-quicker",
