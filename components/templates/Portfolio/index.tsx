@@ -15,9 +15,9 @@ export const Portfolio = async (props: Props) => {
   const { t } = await getTranslationInSSR(props.lng, 'main')
 
   return (
-    <section id="Projects">
+    <section id="Activities">
       <MotionFadeInFromBottomWithScroll>
-        <SectionTitle title="Projects" index="03" />
+        <SectionTitle title="Activities" index="03" />
       </MotionFadeInFromBottomWithScroll>
       {PROJECTS.map((image, index) => {
         return (

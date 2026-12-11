@@ -2,13 +2,12 @@
   "hello": "hello world",
   "title": "Noah",
   "description": "Noah's profile",
-
   "header": {
     "name": "Noah",
     "nabs": {
       "about": "About",
       "experience": "Experience",
-      "portfolio": "Projects",
+      "portfolio": "Activities",
       "contact": "Contact"
     }
   },
@@ -41,17 +40,35 @@
     }
   },
   "portfolio": {
-    "viewAllProjects": "View all projects",
+    "viewAllProjects": "View all activities",
     "items": [
       {
-        "subTitle": "Google extension",
+        "subTitle": "Side project",
+        "title": "HairCome",
+        "description": "A site for finding home-visit hairdressers by area in Japan. I built and run it on my own.",
+        "technologies": "TypeScript,Next.js,Prisma,PostgreSQL,Trigger.dev,OpenAI",
+        "github": "https://github.com/noah-00/haircome",
+        "demo": "https://haircome.jp",
+        "type": "Products"
+      },
+      {
+        "subTitle": "Talk",
+        "title": "Using Upwork to Build Your First Canadian Work Experience",
+        "description": "Talked to ~30 people at an engineering community in Vancouver about winning work on Upwork.",
+        "technologies": "Upwork,Freelance,Career",
+        "github": "",
+        "demo": "",
+        "type": "Sharing"
+      },
+      {
+        "subTitle": "Side project",
         "title": "Anki Quicker",
         "description": "Anki Quicker is a Google Chrome extension that allows you to quickly add cards to Anki.",
         "image": "AnkiQuikcer",
         "technologies": "TypeScript,React,Next.js,Tailwind,Anki-Connect-API",
         "github": "https://github.com/noah-00/anki-quicker",
         "demo": "https://chromewebstore.google.com/detail/anki-quicker/bkffcipebmidpcbhipmblnpmoaofdinh?hl=en",
-        "type": "Web Services"
+        "type": "Products"
       }
     ]
   },

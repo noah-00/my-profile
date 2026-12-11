@@ -1,4 +1,6 @@
 import AnkiQuikcer from '@/public/images/anki_quikcer.png'
+import HairCome from '@/public/images/haircome.jpg'
+import TalkFrogUpwork from '@/public/images/talk_frog_upwork.jpg'
 
 export const HEADER_MENU = [
   'header.nabs.about',
@@ -45,4 +47,4 @@ export const TECH_STACKS: { [key: string]: { name: string } } = {
 
 export const MAIL_ADDRESS = 'naoya.ishizaka.tech@gmail.com'
 
-export const PROJECTS = [AnkiQuikcer]
+export const PROJECTS = [HairCome, TalkFrogUpwork, AnkiQuikcer]

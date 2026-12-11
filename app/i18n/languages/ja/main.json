@@ -2,13 +2,12 @@
   "hello": "こんにちは",
   "title": "Noah",
   "description": "ノアのプロフィール",
-
   "header": {
     "name": "Naoya Ishizaka",
     "nabs": {
       "about": "About",
       "experience": "Experience",
-      "portfolio": "Projects",
+      "portfolio": "Activities",
       "contact": "Contact"
     }
   },
@@ -41,17 +40,35 @@
     }
   },
   "portfolio": {
-    "viewAllProjects": "すべてのプロジェクトを見る",
+    "viewAllProjects": "すべて見る",
     "items": [
       {
-        "subTitle": "Google 拡張機能",
+        "subTitle": "個人開発",
+        "title": "ヘアカム",
+        "description": "訪問理美容師をエリアから探せるサイト。企画から開発・運営まで一人で担当しています。",
+        "technologies": "TypeScript,Next.js,Prisma,PostgreSQL,Trigger.dev,OpenAI",
+        "github": "https://github.com/noah-00/haircome",
+        "demo": "https://haircome.jp",
+        "type": "Products"
+      },
+      {
+        "subTitle": "登壇",
+        "title": "カナダの最初のキャリアに Upwork を活用する会",
+        "description": "バンクーバーのエンジニアコミュニティで、約30人に向けて Upwork で仕事を取る方法を話しました。",
+        "technologies": "Upwork,Freelance,Career",
+        "github": "",
+        "demo": "",
+        "type": "Sharing"
+      },
+      {
+        "subTitle": "個人開発",
         "title": "Anki Quicker",
         "description": "Anki Quickerは、人気の学習アプリAnkiのGoogle拡張機能です。英単語のカードの追加をより効率的にしてくれます。",
         "image": "AnkiQuikcer",
         "technologies": "TypeScript,React,Next.js,Tailwind,Anki-Connect-API",
         "github": "https://github.com/noah-00/anki-quicker",
         "demo": "https://chromewebstore.google.com/detail/anki-quicker/bkffcipebmidpcbhipmblnpmoaofdinh?hl=ja",
-        "type": "Web Services"
+        "type": "Products"
       }
     ]
   },
