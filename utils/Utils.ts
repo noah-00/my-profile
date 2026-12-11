@@ -16,12 +16,6 @@ export const getExperienceYears = () => {
     totalMonths -= 1
   }
 
-  let years = Math.floor(totalMonths / 12)
-  const remainingMonths = totalMonths % 12
-
-  if (remainingMonths >= 6) {
-    years += 1
-  }
-
-  return years
+  // Floor so the copy can say "5+ years" / "5年以上"
+  return Math.floor(totalMonths / 12)
 }

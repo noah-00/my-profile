@@ -13,8 +13,8 @@
     }
   },
   "top": {
-    "introduction-1": "React/Next.jsなどのフロントエンドの技術を中心に、約{{experienceYears}}年間Webアプリの開発に携わっております。",
-    "introduction-2": "ユーザー目線に立ち、UI/UXの向上を常に考えながらプロダクト開発に取り組んでいます。"
+    "introduction-1": "TypeScript・React・Solid・Node.js を中心に、{{experienceYears}}年以上 Web プロダクトの開発に携わっています。",
+    "introduction-2": "課題を見つけるところから、設計・実装・リリース後の改善まで一貫して担当し、事業の数字を動かすプロダクトづくりに取り組んでいます。"
   },
   "about": {
     "howIWork": {

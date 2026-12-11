@@ -41,7 +41,7 @@ export const Top = async (props: TypeProps) => {
           </h1>
         </RenderText>
         <RenderText delay={0.7}>
-          <h2 className="text-[30px] font-semibold">Frontend developer</h2>
+          <h2 className="text-[30px] font-semibold">Product Engineer</h2>
         </RenderText>
         <RenderText delay={0.8}>
           <p>
