@@ -17,7 +17,7 @@ export const Portfolio = async (props: Props) => {
   return (
     <section id="Activities">
       <MotionFadeInFromBottomWithScroll>
-        <SectionTitle title="Activities" index="03" />
+        <SectionTitle title="Activities" index="04" />
       </MotionFadeInFromBottomWithScroll>
       {PROJECTS.map((image, index) => {
         return (

@@ -7,6 +7,7 @@
     "nabs": {
       "about": "About",
       "experience": "Experience",
+      "recommendations": "Recommendations",
       "portfolio": "Activities",
       "contact": "Contact"
     }
@@ -195,6 +196,23 @@
         ]
       }
     }
+  },
+  "recommendations": {
+    "showMore": "Show more",
+    "showLess": "Show less",
+    "seeOnLinkedIn": "See all on LinkedIn",
+    "items": [
+      {
+        "name": "David Lu",
+        "role": "Product Manager (my.music)",
+        "text": "Back in 2025, I had the pleasure and privilege of bringing Naoya on board to my.MUSIC. Right away, I was amazed at how little supervision he needed. He was able to handle the tickets I assigned to him independently and build everything to the exact specification.\n\nHe took ownership of major projects for us, including our internal dashboards and a headless WHMCS setup. WHMCS is an old platform that can be frustrating to grasp and work with, yet Naoya figured out the legacy mechanics and how the registry and registrar APIs connected to one another. From there, he came up with elegant, efficient systems to tie everything together.\n\nNaoya demonstrated deep technical knowledge well beyond the surface-level understanding many others rely on in the modern age of AI-empowered coding. As a frontend engineer, he also has a keen eye for design, coordinating easily with our designers and providing valuable feedback along the way.\n\nDay to day, he was great to have on the team. He communicated clearly, took feedback well, and I only ever needed to teach him something once. Everyone enjoyed working with him, and he would be a huge asset to any engineering team looking for a strong intermediate engineer.\n\nIt has been both a privilege and my pleasure to work with Naoya."
+      },
+      {
+        "name": "Joel Arnold",
+        "role": "Founder (Find My ADU)",
+        "text": "Naoya is one of the most skilled, punctual, creative & eager developers I’ve ever worked with. I was sitting on a business idea for a while & finally decided to pull the trigger on it. Naoya helped bring the idea to life & developed a solid foundation for the website. He’s extremely organized & helped set up a structure for all future projects and made the whole development way less daunting by organizing all tasks into different 1-2 week long sprints. I’m incredibly grateful to have worked alongside Naoya & anyone would be lucky to have him on their team."
+      }
+    ]
   },
   "contact": {
     "title": "Get In Touch",

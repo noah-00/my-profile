@@ -20,7 +20,7 @@ export const Contact = async (props: Props) => {
   return (
     <section id="Contact">
       <MotionFadeInFromBottomWithScroll>
-        <SectionTitle title="Contact" index="04" />
+        <SectionTitle title="Contact" index="05" />
       </MotionFadeInFromBottomWithScroll>
       <MotionFadeInFromBottomWithScroll>
         <div className="hero">
