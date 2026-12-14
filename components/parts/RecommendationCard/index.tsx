@@ -4,7 +4,9 @@ import { useEffect, useRef, useState } from 'react'
 
 type Props = {
   name: string
+  initials?: string
   role: string
+  company: string
   text: string
   note?: string
   showMoreLabel: string
@@ -12,11 +14,13 @@ type Props = {
 }
 
 export const RecommendationCard = (props: Props) => {
-  const initials = props.name
-    .split(' ')
-    .map((word) => word[0])
-    .join('')
-    .toUpperCase()
+  const initials =
+    props.initials ??
+    props.name
+      .split(' ')
+      .map((word) => word[0])
+      .join('')
+      .toUpperCase()
   const textRef = useRef<HTMLParagraphElement>(null)
   const [isOpen, setIsOpen] = useState(false)
   const [isClamped, setIsClamped] = useState(false)
@@ -38,6 +42,7 @@ export const RecommendationCard = (props: Props) => {
         <div>
           <div className="font-bold">{props.name}</div>
           <div className="text-sm opacity-70">{props.role}</div>
+          <div className="text-sm opacity-70">{props.company}</div>
         </div>
       </figcaption>
       <blockquote className="mt-4">

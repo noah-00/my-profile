@@ -22,12 +22,14 @@ export const Recommendations = async (props: Props) => {
         <SectionTitle title="Recommendations" index="03" />
       </MotionFadeInFromBottomWithScroll>
       <MotionFadeInFromBottomWithScroll>
-        <div className="grid items-start gap-6 md:grid-cols-2">
+        <div className="grid items-start gap-6 md:grid-cols-2 lg:grid-cols-3">
           {indexes.map((index) => (
             <RecommendationCard
               key={index}
               name={t(`recommendations.items.${index}.name`)}
+              initials={t(`recommendations.items.${index}.initials`, { defaultValue: '' }) || undefined}
               role={t(`recommendations.items.${index}.role`)}
+              company={t(`recommendations.items.${index}.company`)}
               text={t(`recommendations.items.${index}.text`)}
               note={note || undefined}
               showMoreLabel={t('recommendations.showMore')}
