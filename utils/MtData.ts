@@ -51,4 +51,4 @@ export const MAIL_ADDRESS = 'naoya.ishizaka.tech@gmail.com'
 export const PROJECTS = [HairCome, TalkFrogUpwork, AnkiQuikcer]
 
 export const LINKEDIN_RECOMMENDATIONS_URL = 'https://www.linkedin.com/in/naoya-ishizaka/details/recommendations/'
-export const RECOMMENDATION_COUNT = 2
+export const RECOMMENDATION_COUNT = 3
