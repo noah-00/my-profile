@@ -17,8 +17,4 @@
 
 - 日本語と英語の切り替え（ブラウザの言語設定で自動で選びます）
 - ライトモードとダークモードの切り替え
-- About、Experience、Projects、Contact の4つのセクション
-
-## 技術
-
-Next.js 13（App Router）, TypeScript, Tailwind CSS, Framer Motion, i18next, next-themes, Vercel
+- About、Experience、Recommendations、Activities、Contact の5つのセクション
