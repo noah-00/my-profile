@@ -17,8 +17,4 @@ A portfolio site with my background, work experience, projects, and contact deta
 
 - Japanese and English, chosen automatically from the browser's language setting
 - Light and dark mode
-- Four sections: About, Experience, Projects, and Contact
-
-## Tech
-
-Next.js 13 (App Router), TypeScript, Tailwind CSS, Framer Motion, i18next, next-themes, Vercel
+- Five sections: About, Experience, Recommendations, Activities, and Contact
